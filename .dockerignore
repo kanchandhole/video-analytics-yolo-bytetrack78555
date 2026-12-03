@@ -1,0 +1,6 @@
+comv1
+.git
+__pycache__
+data/*
+outputs/*
+*.mp4
