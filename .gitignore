@@ -1,0 +1,6 @@
+comv1/
+__pycache__/
+data/
+outputs/
+*.mp4
+*.pt
